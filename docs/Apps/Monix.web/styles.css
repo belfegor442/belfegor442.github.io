@@ -59,7 +59,7 @@ button{font:inherit}
   --m-white:#f5f7f1;
   --m-max:1180px;
 }
-.m-page{overflow:hidden;background:var(--m-paper)}
+.m-page{overflow-x:hidden;background:var(--m-paper)}
 .m-wrap{width:min(calc(100% - 64px),var(--m-max));margin-inline:auto}
 .m-header .container{max-width:var(--m-max)}
 .m-header .logo-mark{background:var(--m-ink);color:var(--m-paper);border-color:var(--m-ink)}
