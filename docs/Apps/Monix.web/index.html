@@ -8,8 +8,10 @@
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://northassembly.work.gd/docs/Apps/Monix.web/">
   <link rel="icon" type="image/png" href="Assets/logo.png">
-  <link rel="stylesheet" href="/styles.css?v=20261203-3">
-  <link rel="stylesheet" href="./styles.css?v=20261203-3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=20261203-4">
   <title>Monix — System Observability Suite</title>
 </head>
 <body class="m-page">
@@ -42,60 +44,12 @@
           </div>
 
           <div class="m-product-visual">
-            <div class="m-visual-caption"><span>PRODUCT INTERFACE / OVERVIEW</span><span>CONCEPT PREVIEW</span></div>
-            <div class="m-live-preview" role="img" aria-label="Illustrative Monix desktop interface showing resource cards, a performance chart, process list and system status.">
-              <aside class="m-preview-rail">
-                <div class="m-preview-brand"><span class="m-preview-mark">M</span><span>MONIX</span></div>
-                <p class="m-preview-group">WORKSPACE</p>
-                <div class="m-preview-nav active">Overview</div>
-                <div class="m-preview-nav">Hardware</div>
-                <div class="m-preview-nav">Tasks</div>
-                <div class="m-preview-nav">Usage</div>
-                <p class="m-preview-group">ACTIVITY</p>
-                <div class="m-preview-nav">Logs</div>
-                <div class="m-preview-nav">Events</div>
-                <div class="m-preview-nav">Network</div>
-                <p class="m-preview-group">SYSTEM</p>
-                <div class="m-preview-nav">Settings</div>
-              </aside>
-              <div class="m-preview-main">
-                <div class="m-preview-top"><span class="m-preview-title">System overview</span><span class="m-preview-status">PREVIEW MODE</span></div>
-                <p class="m-preview-subtitle">RESOURCE SUMMARY / SAMPLE VIEW</p>
-                <div class="m-preview-kpis">
-                  <div class="m-kpi"><span>CPU LOAD</span><strong>24.8%</strong><small>PROCESSOR</small></div>
-                  <div class="m-kpi"><span>MEMORY</span><strong>18.6 GB</strong><small>32 GB TOTAL</small></div>
-                  <div class="m-kpi"><span>GPU LOAD</span><strong>31.2%</strong><small>GRAPHICS</small></div>
-                </div>
-                <div class="m-preview-middle">
-                  <div class="m-chart-card">
-                    <div class="m-chart-head"><span>PERFORMANCE HISTORY</span><span>60 SEC</span></div>
-                    <svg class="m-chart" viewBox="0 0 420 110" preserveAspectRatio="none" aria-hidden="true">
-                      <defs><linearGradient id="m-chart-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b5ed67" stop-opacity=".24"/><stop offset="1" stop-color="#b5ed67" stop-opacity="0"/></linearGradient></defs>
-                      <path class="m-chart-grid" d="M0 16H420M0 44H420M0 72H420M0 100H420"/>
-                      <path class="m-chart-area" d="M0 76 L24 69 L48 74 L72 58 L96 64 L120 54 L144 61 L168 42 L192 51 L216 48 L240 56 L264 34 L288 44 L312 39 L336 51 L360 35 L384 41 L420 25 L420 110 L0 110Z"/>
-                      <path class="m-chart-line" d="M0 76 L24 69 L48 74 L72 58 L96 64 L120 54 L144 61 L168 42 L192 51 L216 48 L240 56 L264 34 L288 44 L312 39 L336 51 L360 35 L384 41 L420 25"/>
-                    </svg>
-                  </div>
-                  <div class="m-status-card">
-                    <div class="m-status-head"><span>SYSTEM STATUS</span><span>●</span></div>
-                    <div class="m-status-list">
-                      <div class="m-status-row"><span><i class="m-status-dot"></i>CPU</span><b>OK</b></div>
-                      <div class="m-status-row"><span><i class="m-status-dot"></i>MEMORY</span><b>OK</b></div>
-                      <div class="m-status-row"><span><i class="m-status-dot"></i>STORAGE</span><b>OK</b></div>
-                      <div class="m-status-row"><span><i class="m-status-dot"></i>NETWORK</span><b>OK</b></div>
-                    </div>
-                  </div>
-                </div>
-                <div class="m-process-card">
-                  <div class="m-process-head"><span>TOP PROCESSES</span><span>CPU</span><span>MEM</span></div>
-                  <div class="m-process-row"><span>System</span><span>0.4%</span><span>0.2%</span></div>
-                  <div class="m-process-row"><span>Desktop Window Manager</span><span>1.2%</span><span>0.8%</span></div>
-                  <div class="m-process-row"><span>Explorer</span><span>0.3%</span><span>0.5%</span></div>
-                </div>
-                <div class="m-preview-footer"><span>MONIX / SYSTEM OVERVIEW</span><span>WINDOWS X64</span></div>
-              </div>
-            </div>
-            <p class="m-preview-disclaimer">Illustrative interface concept. All values shown are sample data, not live readings from your PC.</p>
+            <div class="m-visual-caption"><span>MONIX DESKTOP / VERSION 1.0.0-BETA.2</span><span>APPLICATION CAPTURE</span></div>
+            <a class="m-demo-shot-link" href="./Assets/monix-demo-beta2.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the full Monix application capture">
+              <img class="m-demo-shot" src="./Assets/monix-demo-beta2.webp" alt="Real Monix desktop application capture showing system monitoring, CPU and GPU readings, memory usage, network activity, event stream, process list and logs." width="900" height="600" fetchpriority="high">
+            </a>
+            <div class="m-shot-caption"><span>CAPTURE FROM THE MONIX DESKTOP BUILD</span><span>WINDOWS / X64</span></div>
+            <p class="m-preview-disclaimer">Actual application screen supplied for this product page. Values and device state belong to the captured session.</p>
           </div>
         </div>
 
