@@ -3,100 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Monix by North Assembly — a Windows system observability suite for monitoring, hardware inspection and structured activity logging.">
-  <meta name="theme-color" content="#090d0a">
-  <link rel="canonical" href="https://northassembly.work.gd/docs/projects/monix/">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://northassembly.work.gd/docs/Apps/Monix.web/">
+  <meta http-equiv="refresh" content="0;url=/docs/Apps/Monix.web/">
   <title>Monix — North Assembly</title>
+  <link rel="stylesheet" href="/styles.css?v=20261203-3">
   <style>
-    @font-face{font-family:VHSGothic;src:url("/docs/Apps/Monix.web/Fonts/vhs-gothic.ttf") format("truetype");font-display:swap}
-    :root{color-scheme:dark;--bg:#090d0a;--panel:#0e1510;--ink:#e7eee4;--muted:#93a092;--dim:#647263;--line:#253329;--green:#a4f47b;--green2:#6fbd58;--amber:#e2c47a;--max:1120px;--mono:"Cascadia Mono","SFMono-Regular",Consolas,monospace}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--bg)}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
-    body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.2;background-image:linear-gradient(to right,#a4f47b0b 1px,transparent 1px),linear-gradient(to bottom,#a4f47b0b 1px,transparent 1px);background-size:48px 48px}
-    body:after{content:"";position:fixed;inset:0;z-index:20;pointer-events:none;opacity:.1;background:repeating-linear-gradient(to bottom,transparent 0,transparent 3px,#000 4px);animation:scan 13s linear infinite}
-    a{color:inherit}a:focus-visible{outline:2px solid var(--green);outline-offset:4px}.wrap{width:min(calc(100% - 48px),var(--max));margin-inline:auto}
-    .topbar{position:sticky;top:0;z-index:15;border-bottom:1px solid var(--line);background:#090d0aeb;backdrop-filter:blur(14px)}
-    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:700 10px var(--mono);letter-spacing:1.4px}.brand-mark{display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--green);color:var(--green);font:21px VHSGothic,var(--mono)}.nav-links{display:flex;gap:20px}.nav a{color:var(--muted);font:9px var(--mono);letter-spacing:1px;text-decoration:none}.nav a:hover{color:var(--green)}
-    main,footer{position:relative;z-index:1}.kicker{margin:0;color:var(--green);font:10px var(--mono);letter-spacing:1.6px;text-transform:uppercase}
-    .hero{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center;padding:clamp(80px,11vw,135px) 0 60px}
-    .eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font:10px var(--mono);letter-spacing:1.7px}.eyebrow:before{content:"";width:22px;height:1px;background:var(--green)}
-    h1{margin:24px 0 22px;color:var(--green);font:clamp(76px,12vw,138px)/.8 VHSGothic,var(--mono);letter-spacing:-.05em;text-shadow:0 0 28px #a4f47b13}
-    .hero-copy{max-width:610px;margin:0;color:#b5c1b2;font-size:clamp(16px,1.7vw,19px);line-height:1.8}
-    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}.button{min-height:45px;display:inline-flex;align-items:center;justify-content:center;gap:14px;padding:0 16px;border:1px solid var(--green);background:var(--green);color:#091008;text-decoration:none;font:700 9px var(--mono);letter-spacing:1px;transition:all .18s}.button:hover{background:transparent;color:var(--green);transform:translateY(-2px)}.button.secondary{border-color:var(--line);background:transparent;color:var(--ink)}.button.secondary:hover{border-color:var(--green);color:var(--green)}
-    .instrument{position:relative;overflow:hidden;border:1px solid #3d5941;background:linear-gradient(145deg,#101a12,#0b100c);padding:22px;box-shadow:0 25px 70px #0008}.instrument:before{content:"";position:absolute;left:0;right:0;top:-30%;height:25%;background:linear-gradient(180deg,transparent,#a4f47b14,transparent);animation:sweep 7s linear infinite}
-    .instrument-head{display:flex;justify-content:space-between;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--muted);font:9px var(--mono);letter-spacing:1px}
-    .instrument-main{display:grid;grid-template-columns:1fr 100px;gap:20px;align-items:center;padding:28px 0}
-    .instrument-main strong{display:block;color:var(--green);font:36px VHSGothic,var(--mono)}.instrument-main span{display:block;margin-top:5px;color:var(--dim);font:9px var(--mono);letter-spacing:1px}
-    .scope-ring{width:92px;height:92px;display:grid;place-items:center;border:1px solid var(--green);border-radius:50%;position:relative;animation:rotate 18s linear infinite}.scope-ring:before,.scope-ring:after{content:"";position:absolute;border:1px solid #a4f47b50;border-radius:50%}.scope-ring:before{inset:9px}.scope-ring:after{inset:22px}.scope-ring i{width:5px;height:5px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
-    .instrument-rows{display:grid;gap:8px}.instrument-row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);color:var(--muted);font:9px var(--mono)}.instrument-row b{color:var(--ink);font-weight:400}.pulse{display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--green);box-shadow:0 0 9px var(--green);animation:pulse 1.8s ease-in-out infinite}
-    .facts{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}.fact{padding:18px 22px;border-right:1px solid var(--line)}.fact:first-child{padding-left:0}.fact:last-child{border:0}.fact strong{display:block;font:10px var(--mono);color:var(--ink)}.fact span{display:block;margin-top:5px;color:var(--dim);font-size:10px}
-    .section{padding:clamp(68px,8vw,95px) 0;border-bottom:1px solid var(--line)}.section-head{display:grid;grid-template-columns:1fr minmax(250px,420px);gap:38px;align-items:end;margin-bottom:34px}h2{margin:12px 0 0;color:var(--ink);font:clamp(34px,5vw,56px)/1.04 VHSGothic,var(--mono);letter-spacing:-.02em}.section-intro{margin:0;color:var(--muted);font-size:11px;line-height:1.9}
-    .grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #3d5941;border-left:1px solid var(--line)}.card{min-height:166px;padding:19px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#0c120d;transition:background .2s}.card:hover{background:#121c13}.card small{color:var(--green);font:8px var(--mono);letter-spacing:1px}.card h3{margin:22px 0 7px;font-size:14px}.card p{margin:0;color:var(--muted);font-size:10px;line-height:1.8}
-    .scope{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px}.scope-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}.scope-list li{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:11px}.scope-list b{color:var(--green);font:9px var(--mono);font-weight:400}
-    .release{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;padding:28px;border:1px solid var(--green2);background:linear-gradient(120deg,#122014,#0c120d 70%)}.release h3{margin:8px 0;color:var(--green);font:28px VHSGothic,var(--mono)}.release p{max-width:650px;margin:0;color:var(--muted);font-size:10px;line-height:1.8}
-    .footer{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:25px 0;color:var(--dim);font:9px var(--mono);letter-spacing:1px}.footer a{color:var(--muted);text-decoration:none}.footer a:hover{color:var(--green)}
-    @keyframes scan{from{transform:translateY(-10px)}to{transform:translateY(10px)}}@keyframes sweep{0%{top:-30%}100%{top:120%}}@keyframes rotate{to{transform:rotate(360deg)}}@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1;box-shadow:0 0 12px var(--green)}}
-    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:38px}.instrument{max-width:560px}.grid{grid-template-columns:repeat(2,1fr)}.section-head{grid-template-columns:1fr;gap:16px}.scope{gap:35px}}
-    @media(max-width:560px){.wrap{width:calc(100% - 32px)}.nav{min-height:62px}.nav-links{gap:12px}.nav-links a{font-size:8px}.hero{padding-top:70px}.actions{flex-direction:column;align-items:stretch}.facts{grid-template-columns:1fr}.fact,.fact:first-child{padding:14px 0;border-right:0;border-bottom:1px solid var(--line)}.fact:last-child{border-bottom:0}.grid{grid-template-columns:1fr}.card{min-height:135px}.card h3{margin-top:15px}.scope{grid-template-columns:1fr;gap:22px}.release{grid-template-columns:1fr}.footer{align-items:flex-start;flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body:after,.instrument:before,.scope-ring,.pulse{animation:none!important}*,*::before,*::after{transition:none!important}}
+    body{min-height:100vh;display:grid;place-items:center;background:#f3f2ed}
+    .redirect-card{width:min(560px,calc(100% - 40px));padding:36px;border:1px solid #d2d4ca;background:#f8f8f4}
+    .redirect-card p{color:#666b61;font:10px "IBM Plex Mono",monospace;letter-spacing:1px}
+    .redirect-card h1{margin:20px 0 12px;font:500 clamp(38px,7vw,62px)/1 "Playfair Display",Georgia,serif;letter-spacing:-.06em}
+    .redirect-card a{display:inline-flex;margin-top:16px;padding:13px 16px;background:#151713;color:#f3f2ed;text-decoration:none;font:600 9px "IBM Plex Mono",monospace;letter-spacing:1px}
   </style>
+  <script>window.location.replace("/docs/Apps/Monix.web/");</script>
 </head>
 <body>
-  <header class="topbar"><div class="wrap nav">
-    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">M.</span><span>NORTH ASSEMBLY / MONIX</span></a>
-    <nav class="nav-links" aria-label="Page navigation"><a href="/docs/projects/">← PROJECTS</a><a href="/docs/Apps/Monix.web/">PRODUCT PAGE ↗</a></nav>
-  </div></header>
-  <main>
-    <section class="wrap hero">
-      <div>
-        <p class="eyebrow">01 / WINDOWS SYSTEM SUITE</p>
-        <h1>MONIX.</h1>
-        <p class="hero-copy">A system observability suite for understanding what is happening inside a Windows machine. Monitor resources, inspect hardware and processes, and review system activity through a single, focused interface.</p>
-        <div class="actions"><a class="button" href="/docs/Apps/Monix.web/">EXPLORE MONIX <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/belfegor442/Monix-31ago-stable/releases/tag/v1.0.0-beta.2" target="_blank" rel="noopener noreferrer">LATEST PUBLIC BUILD <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <aside class="instrument" aria-label="Monix product identity panel">
-        <div class="instrument-head"><span>MONIX / SYSTEM PROFILE</span><span>NA / 2026</span></div>
-        <div class="instrument-main"><div><strong>OBSERVE.</strong><span>INSPECT · TRACE · UNDERSTAND</span></div><div class="scope-ring" aria-hidden="true"><i></i></div></div>
-        <div class="instrument-rows">
-          <div class="instrument-row"><span><i class="pulse"></i>PRODUCT STATE</span><b>PUBLIC BETA</b></div>
-          <div class="instrument-row"><span>PLATFORM</span><b>WINDOWS X64</b></div>
-          <div class="instrument-row"><span>RELEASE</span><b>1.0.0-BETA.2</b></div>
-        </div>
-      </aside>
-    </section>
-    <section class="wrap"><div class="facts">
-      <div class="fact"><strong>MONITORING</strong><span>System and process activity</span></div>
-      <div class="fact"><strong>INSPECTION</strong><span>Hardware and resource views</span></div>
-      <div class="fact"><strong>ACTIVITY</strong><span>Logs and event information</span></div>
-    </div></section>
-
-    <section class="section"><div class="wrap">
-      <div class="section-head"><div><p class="kicker">02 / PRODUCT CAPABILITIES</p><h2>One suite.<br>Distinct workflows.</h2></div><p class="section-intro">Monix is organized around dedicated views for the information that matters during system inspection. The current public beta includes the following core areas.</p></div>
-      <div class="grid">
-        <article class="card"><small>01 / OVERVIEW</small><h3>System overview</h3><p>Review key system status and available resource readings.</p></article>
-        <article class="card"><small>02 / HARDWARE</small><h3>Hardware</h3><p>Inspect hardware information and supported sensor values.</p></article>
-        <article class="card"><small>03 / TASKS</small><h3>Tasks</h3><p>Inspect running processes and their resource use.</p></article>
-        <article class="card"><small>04 / USAGE</small><h3>Usage</h3><p>Review CPU, memory and available resource information.</p></article>
-        <article class="card"><small>05 / LOGS</small><h3>Logs</h3><p>Review structured application and system activity.</p></article>
-        <article class="card"><small>06 / EVENTS</small><h3>Events</h3><p>Inspect information collected from supported Windows event sources.</p></article>
-        <article class="card"><small>07 / NETWORK</small><h3>Network</h3><p>Review network interfaces and available activity information.</p></article>
-        <article class="card"><small>08 / SETTINGS</small><h3>Settings</h3><p>Configure the available interface and collection preferences.</p></article>
-      </div>
-    </div></section>
-
-    <section class="section"><div class="wrap scope">
-      <div><p class="kicker">03 / PROJECT DIRECTION</p><h2>Useful data.<br>Honest status.</h2><p class="section-intro" style="margin-top:17px">The interface should make a distinction between measured values, unavailable sources and features still under development.</p></div>
-      <ul class="scope-list">
-        <li><b>01</b><span>Hardware sensor coverage depends on the device and available telemetry sources.</span></li>
-        <li><b>02</b><span>Unavailable readings are presented as N/D rather than estimated from unrelated values.</span></li>
-        <li><b>03</b><span>Monitoring and event inspection are the focus of the current public build.</span></li>
-        <li><b>04</b><span>Security automation and emergency response capabilities remain under development.</span></li>
-      </ul>
-    </div></section>
-
-    <section class="section"><div class="wrap">
-      <div class="release"><div><p class="kicker">04 / AVAILABLE NOW</p><h3>Monix 1.0.0-beta.2</h3><p>Public pre-release for Windows 10 version 1809 or later and Windows 11, x64. The installer is self-contained. Review release notes and verify the published checksum before installing.</p></div><a class="button" href="/docs/Apps/Monix.web/">PRODUCT DETAILS &amp; DOWNLOAD <span aria-hidden="true">↗</span></a></div>
-    </div></section>
+  <main class="redirect-card">
+    <p>NORTH ASSEMBLY / MONIX</p>
+    <h1>Opening the Monix product page.</h1>
+    <p>The Monix project and product information now live in one place.</p>
+    <a href="/docs/Apps/Monix.web/">CONTINUE TO MONIX ↗</a>
   </main>
-  <footer class="wrap footer"><span>NORTH ASSEMBLY / MONIX</span><a href="/docs/projects/">BACK TO PROJECTS ↗</a></footer>
 </body>
 </html>
