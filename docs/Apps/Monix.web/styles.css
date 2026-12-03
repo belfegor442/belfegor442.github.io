@@ -1,3 +1,51 @@
+
+/* Standalone page foundation: do not depend on the North Assembly global stylesheet */
+:root{
+  --mono:"IBM Plex Mono", "Cascadia Mono", Consolas, monospace;
+  --display:"Playfair Display", Georgia, "Times New Roman", serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--m-paper)}
+body{margin:0;min-height:100vh;background:var(--m-paper);color:var(--m-ink);font-family:"IBM Plex Sans",Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit}
+button{font:inherit}
+::selection{background:var(--m-acid);color:var(--m-ink)}
+.container{width:min(calc(100% - 64px),var(--m-max));margin-inline:auto}
+.site-header{position:sticky;top:0;z-index:30;background:rgba(243,242,237,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--m-line)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:11px;color:var(--m-ink);text-decoration:none;font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:1.6px;white-space:nowrap}
+.logo-mark{position:relative;display:grid;place-items:center;width:29px;height:29px;border:1px solid var(--m-ink);font-family:var(--mono);font-size:13px}
+.logo-mark:after{content:"M";position:absolute;inset:0;display:grid;place-items:center}
+.nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px)}
+.nav-links a{color:var(--m-muted);font-family:var(--mono);font-size:9px;letter-spacing:1.1px;text-decoration:none;transition:color .16s,background .16s}
+.nav-links a:hover{color:var(--m-ink)}
+.menu-button{display:none;min-width:66px;height:35px;padding:0 12px;border:1px solid var(--m-line);background:transparent;color:var(--m-ink);font-family:var(--mono);font-size:9px;letter-spacing:1px;cursor:pointer}
+.m-demo-shot-link{display:block;overflow:hidden;border:1px solid #263329;background:#050805;box-shadow:0 16px 40px #101a1024}
+.m-demo-shot{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center;background:#050805}
+.m-shot-caption{display:flex;justify-content:space-between;gap:14px;padding:10px 12px;background:#171d16;color:#c7d0bf;font:8px/1.5 var(--mono);letter-spacing:.7px}
+.m-shot-caption span:last-child{color:var(--m-acid);text-align:right}
+@media(max-width:800px){
+ .container{width:calc(100% - 32px)}
+ .nav{height:64px}
+ .menu-button{display:block}
+ .nav-links{position:absolute;top:64px;left:16px;right:16px;display:none;flex-direction:column;align-items:stretch;gap:0;padding:4px 15px;background:var(--m-paper);border:1px solid var(--m-line);box-shadow:0 14px 28px #15171312}
+ .nav-links.is-open{display:flex}
+ .nav-links a{padding:14px 0;border-bottom:1px solid var(--m-line)}
+ .nav-links a:last-child{border-bottom:0}
+}
+@media(max-width:560px){
+ .container{width:calc(100% - 32px)}
+ .nav{height:62px}
+ .logo{font-size:9px;letter-spacing:1px}
+ .logo-mark{width:27px;height:27px}
+ .m-shot-caption{font-size:7px;flex-direction:column;gap:3px}
+ .m-shot-caption span:last-child{text-align:left}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ *,*::before,*::after{transition:none!important}
+}
+
 /* Monix product page — North Assembly visual system */
 :root{
   --m-paper:#f3f2ed;
