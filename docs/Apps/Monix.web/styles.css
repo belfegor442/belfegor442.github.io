@@ -52,7 +52,10 @@ h1{margin:26px 0 15px;color:var(--bright);font:clamp(82px,12vw,148px)/.8 var(--d
 .crt-leds i{width:5px;height:5px;border:1px solid #648660;border-radius:50%}
 .crt-leds i:first-child{background:var(--bright);border-color:var(--bright);box-shadow:0 0 8px var(--bright)}
 .crt-screen{position:relative;overflow:hidden;border:1px solid #557a4c;background:#000;box-shadow:inset 0 0 35px #8be65f11}
-.demo-image{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;filter:contrast(1.02) saturate(.98)}
+.demo-picture{display:block;width:100%;line-height:0;font-size:0;background:#000}
+.demo-strip{display:block;width:100%;height:auto;margin:0;padding:0;border:0;vertical-align:top;image-rendering:auto}
+.demo-strip:first-child{margin-top:0}
+.demo-strip:last-child{margin-bottom:0}
 .crt-screen:before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0,transparent 2px,#8be65f12 3px);opacity:.36}
 .crt-screen:after{content:"";position:absolute;z-index:3;left:0;right:0;top:-35%;height:24%;pointer-events:none;background:linear-gradient(to bottom,transparent,#9cff6f18,transparent);animation:crt-sweep 6.5s linear infinite}
 .crt-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 3px 2px;color:#81967b;font:8px/1.5 var(--mono);letter-spacing:.8px}
