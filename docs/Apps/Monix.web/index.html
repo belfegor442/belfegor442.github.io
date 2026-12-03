@@ -3,169 +3,131 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Monix is a Windows system observability suite for resource monitoring, hardware inspection, process visibility and structured activity logs.">
-  <meta name="theme-color" content="#f3f2ed">
-  <meta name="color-scheme" content="light">
+  <meta name="description" content="Monix — Windows system observability, hardware inspection, process monitoring and diagnostic event logs.">
+  <meta name="theme-color" content="#050805">
+  <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://northassembly.work.gd/docs/Apps/Monix.web/">
   <link rel="icon" type="image/png" href="Assets/logo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=20261203-4">
-  <title>Monix — System Observability Suite</title>
+  <link rel="stylesheet" href="./styles.css?v=20261203-5">
+  <title>MONIX — System Monitor / North Assembly</title>
 </head>
-<body class="m-page">
-  <header class="site-header m-header">
-    <div class="container nav">
-      <a class="logo" href="/" aria-label="North Assembly home"><span class="logo-mark" aria-hidden="true"></span>NORTH ASSEMBLY <span class="m-nav-label">/ MONIX</span></a>
-      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
-        <a href="#capabilities">CAPABILITIES</a>
-        <a href="#approach">APPROACH</a>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="logo" href="/" aria-label="North Assembly"><span class="logo-mark">M</span><span>NORTH ASSEMBLY<small>INDEPENDENT SOFTWARE / MONIX</small></span></a>
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="#features">FEATURES</a>
+        <a href="#engineering">ENGINEERING</a>
         <a href="#release">RELEASE</a>
-        <a class="m-nav-cta" href="#download">DOWNLOAD ↗</a>
+        <a class="nav-download" href="#download">DOWNLOAD ↗</a>
       </nav>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">MENU</button>
     </div>
   </header>
 
   <main id="top">
-    <section class="m-hero">
-      <div class="m-wrap">
-        <div class="m-hero-grid">
-          <div class="m-hero-copy">
-            <p class="m-eyebrow">WINDOWS SYSTEM OBSERVABILITY</p>
-            <h1 class="m-title">Understand<br>your system<em>.</em></h1>
-            <p class="m-lead">Monitor resources, inspect hardware, follow process activity and review system events from one focused desktop workspace. Monix turns the details of your machine into information you can actually use.</p>
-            <div class="m-actions">
-              <a class="m-button" href="#download">GET MONIX <span aria-hidden="true">↗</span></a>
-              <a class="m-button secondary" href="#capabilities">EXPLORE FEATURES <span aria-hidden="true">↓</span></a>
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">WINDOWS / SYSTEM OBSERVABILITY</p>
+            <h1>MONIX</h1>
+            <p class="hero-subtitle">*** SYSTEM MONITORING &amp; DIAGNOSTICS ***</p>
+            <p class="hero-copy"><strong>Know what your machine is doing.</strong> Monitor system resources, inspect hardware, follow running processes and review diagnostic activity through one Windows desktop suite.</p>
+            <div class="hero-actions">
+              <a class="button" href="#download">DOWNLOAD MONIX <span aria-hidden="true">↗</span></a>
+              <a class="button secondary" href="#features">EXPLORE FEATURES <span aria-hidden="true">↓</span></a>
             </div>
-            <p class="m-release-note"><span></span>VERSION 1.0.0-BETA.2 &nbsp;·&nbsp; PUBLIC PRE-RELEASE &nbsp;·&nbsp; WINDOWS X64</p>
+            <p class="version-line"><i class="version-dot" aria-hidden="true"></i> VERSION 1.0.0-BETA.2 / PUBLIC PRE-RELEASE / WIN-X64</p>
           </div>
 
-          <div class="m-product-visual">
-            <div class="m-visual-caption"><span>MONIX DESKTOP / VERSION 1.0.0-BETA.2</span><span>APPLICATION CAPTURE</span></div>
-            <a class="m-demo-shot-link" href="./Assets/monix-demo-beta2.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the full Monix application capture">
-              <img class="m-demo-shot" src="./Assets/monix-demo-beta2.webp" alt="Real Monix desktop application capture showing system monitoring, CPU and GPU readings, memory usage, network activity, event stream, process list and logs." width="400" height="267" fetchpriority="high">
-            </a>
-            <div class="m-shot-caption"><span>CAPTURE FROM THE MONIX DESKTOP BUILD</span><span>WINDOWS / X64</span></div>
-            <p class="m-preview-disclaimer">Actual application screen supplied for this product page. Values and device state belong to the captured session.</p>
+          <div class="crt-frame">
+            <div class="crt-header"><span>MONIX CORE SYSTEM MONITOR / DEMONSTRATION</span><span class="crt-leds" aria-hidden="true"><i></i><i></i><i></i></span></div>
+            <div class="crt-screen">
+              <img class="demo-image" src="./Assets/monix-demo-beta2.webp" alt="Monix desktop application, showing the system overview, CPU, memory, GPU, network, event stream, process list, thermal status, disk usage and diagnostic log." width="640" height="427" fetchpriority="high">
+            </div>
+            <div class="crt-caption"><span>DEMO CAPTURE / MONIX 1.0.0-BETA.2</span><span>SCREEN SIGNAL: OK</span></div>
           </div>
         </div>
 
-        <div class="m-value-strip" aria-label="Core product areas">
-          <div class="m-value"><strong>MONITOR</strong><span>Resources and processes</span></div>
-          <div class="m-value"><strong>INSPECT</strong><span>Hardware and sensors</span></div>
-          <div class="m-value"><strong>TRACE</strong><span>Logs and Windows events</span></div>
-          <div class="m-value"><strong>CONTROL</strong><span>Views and preferences</span></div>
+        <div class="hero-meta-grid" aria-label="Monix product summary">
+          <div class="hero-meta"><strong>MONITOR</strong><span>CPU / MEMORY / GPU</span></div>
+          <div class="hero-meta"><strong>INSPECT</strong><span>HARDWARE / SENSORS</span></div>
+          <div class="hero-meta"><strong>TRACE</strong><span>EVENTS / LOGS</span></div>
+          <div class="hero-meta"><strong>PLATFORM</strong><span>WINDOWS 10 / 11 · X64</span></div>
         </div>
       </div>
     </section>
 
-    <section class="m-section" id="capabilities">
-      <div class="m-wrap">
-        <div class="m-section-head">
-          <div><p class="m-label">01 / PRODUCT CAPABILITIES</p><h2 class="m-section-title">The whole picture.<br>Without the clutter.</h2></div>
-          <p class="m-section-copy">Monix organizes system information into dedicated areas. Move from an overview of the machine to a specific process, sensor reading or event without losing context.</p>
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="section-code">01 / SYSTEM MODULES</p><h2>One machine.<br>Every signal.</h2></div>
+          <p class="section-intro">Monix keeps its information in dedicated modules. Each view has a clear job: inspect the machine, understand resource use or trace activity without mixing everything into one screen.</p>
         </div>
-        <div class="m-capabilities">
-          <article class="m-capability featured">
-            <div class="m-capability-top"><span class="m-capability-number">01 / RESOURCE MONITORING</span><span class="m-capability-icon"><svg viewBox="0 0 24 24"><path d="M3 17.5 8 12l3.5 3.5L21 6"/><path d="M15 6h6v6"/></svg></span></div>
-            <h3>See what is happening.</h3>
-            <p>Follow CPU, memory, GPU and other available resource information through a central overview and dedicated usage views.</p>
-            <span class="m-feature-tag">OVERVIEW / USAGE</span>
-          </article>
-          <article class="m-capability">
-            <div class="m-capability-top"><span class="m-capability-number">02 / HARDWARE</span><span class="m-capability-icon"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4"/></svg></span></div>
-            <h3>Understand your hardware.</h3>
-            <p>Inspect hardware information and supported sensor readings. Availability depends on device firmware and telemetry sources.</p>
-            <span class="m-feature-tag">HARDWARE</span>
-          </article>
-          <article class="m-capability">
-            <div class="m-capability-top"><span class="m-capability-number">03 / PROCESSES</span><span class="m-capability-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><rect x="3" y="11" width="18" height="5" rx="1"/><path d="M7 6.5h.01M7 13.5h.01M3 20h18"/></svg></span></div>
-            <h3>Know what is running.</h3>
-            <p>Review active processes, resource use and available process information in a focused task view.</p>
-            <span class="m-feature-tag">TASKS</span>
-          </article>
-          <article class="m-capability">
-            <div class="m-capability-top"><span class="m-capability-number">04 / ACTIVITY</span><span class="m-capability-icon"><svg viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5z"/><path d="M14 3v5h5M8 12h8M8 16h8"/></svg></span></div>
-            <h3>Keep a useful history.</h3>
-            <p>Review structured application and system logs, plus information collected from supported Windows event sources.</p>
-            <span class="m-feature-tag">LOGS / EVENTS</span>
-          </article>
-          <article class="m-capability">
-            <div class="m-capability-top"><span class="m-capability-number">05 / NETWORK</span><span class="m-capability-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M5.6 5.6a9 9 0 0 0 0 12.8m12.8 0a9 9 0 0 0 0-12.8M8.4 8.4a5 5 0 0 0 0 7.2m7.2 0a5 5 0 0 0 0-7.2"/></svg></span></div>
-            <h3>Inspect connectivity.</h3>
-            <p>Review network interfaces and the activity information currently exposed by supported system sources.</p>
-            <span class="m-feature-tag">NETWORK</span>
-          </article>
-          <article class="m-capability">
-            <div class="m-capability-top"><span class="m-capability-number">06 / CONFIGURATION</span><span class="m-capability-icon"><svg viewBox="0 0 24 24"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></span></div>
-            <h3>Shape your workspace.</h3>
-            <p>Adjust the application's available interface, display and collection preferences.</p>
-            <span class="m-feature-tag">SETTINGS</span>
-          </article>
+        <div class="feature-grid">
+          <article class="feature"><p class="feature-index">01 / OVERVIEW</p><span class="feature-icon">[+]</span><h3>System overview</h3><p>Central system status with current resource readings and the activity that matters.</p></article>
+          <article class="feature"><p class="feature-index">02 / HARDWARE</p><span class="feature-icon">[H]</span><h3>Hardware inspection</h3><p>Hardware inventory and available sensor readings. Unsupported values remain N/D.</p></article>
+          <article class="feature"><p class="feature-index">03 / TASKS</p><span class="feature-icon">[T]</span><h3>Process monitor</h3><p>Running processes, identifiers and available resource usage.</p></article>
+          <article class="feature"><p class="feature-index">04 / USAGE</p><span class="feature-icon">[%]</span><h3>Resource history</h3><p>Dedicated views for CPU, memory and other available resource information.</p></article>
+          <article class="feature"><p class="feature-index">05 / LOGS</p><span class="feature-icon">[L]</span><h3>Diagnostic logs</h3><p>Structured application and system activity with readable event details.</p></article>
+          <article class="feature"><p class="feature-index">06 / EVENTS</p><span class="feature-icon">[E]</span><h3>Windows events</h3><p>Event information collected from supported Windows event channels.</p></article>
+          <article class="feature"><p class="feature-index">07 / NETWORK</p><span class="feature-icon">[N]</span><h3>Network activity</h3><p>Network interfaces and the activity details currently exposed by available sources.</p></article>
+          <article class="feature"><p class="feature-index">08 / SETTINGS</p><span class="feature-icon">[S]</span><h3>Configuration</h3><p>Available application preferences and interface configuration.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="m-section" id="approach">
-      <div class="m-wrap m-principles">
-        <div class="m-principles-intro">
-          <p class="m-label">02 / DESIGN APPROACH</p>
-          <h2 class="m-section-title">Useful information. Honest readings.</h2>
-          <p>System monitoring is only valuable when the interface makes clear what is measured, what is unavailable and what still needs work.</p>
+    <section class="section" id="engineering">
+      <div class="wrap info-layout">
+        <div class="info-copy">
+          <p class="section-code">02 / DATA INTEGRITY</p>
+          <h2>Read the signal.<br>Not the noise.</h2>
+          <p>Monitoring needs to be honest. Hardware readings depend on the machine, firmware and supported sensor sources. Monix should report what it can actually read — and make unavailable information explicit.</p>
         </div>
-        <div class="m-principle-list">
-          <div class="m-principle"><b class="m-principle-num">01</b><div><strong>Real sources, not invented numbers</strong><span>Hardware and sensor readings depend on the device and supported telemetry sources. Unavailable values should remain unavailable.</span></div></div>
-          <div class="m-principle"><b class="m-principle-num">02</b><div><strong>Details when you need them</strong><span>Focused views separate overview metrics, processes, logs, events and network information.</span></div></div>
-          <div class="m-principle"><b class="m-principle-num">03</b><div><strong>Designed for the desktop</strong><span>A Windows-first application with a distinct technical identity and a focus on readable information.</span></div></div>
+        <div class="log-list">
+          <div class="log-row"><span class="log-tag">[OK]</span><div><strong>AVAILABLE TELEMETRY</strong><span>Values are shown when a supported system or hardware source provides them.</span></div></div>
+          <div class="log-row"><span class="log-tag">[N/D]</span><div><strong>UNAVAILABLE READINGS</strong><span>Unsupported or missing sensor values are not replaced with invented estimates.</span></div></div>
+          <div class="log-row"><span class="log-tag">[INFO]</span><div><strong>PUBLIC BETA</strong><span>Monix is still under active development. Coverage and behavior can vary between devices.</span></div></div>
         </div>
       </div>
     </section>
 
-    <section class="m-section" id="release">
-      <div class="m-wrap">
-        <div class="m-release">
-          <div class="m-release-layout">
-            <div>
-              <p class="m-label">03 / CURRENT PUBLIC BUILD</p>
-              <h2>Monix 1.0.0-beta.2</h2>
-              <p class="m-release-copy">A public pre-release of the Windows x64 system suite. The installer is self-contained and includes the application runtime. Sensor coverage varies by hardware and available system sources.</p>
-              <div class="m-release-meta">
-                <div><span>PLATFORM</span><strong>Windows 10 1809+ / 11</strong></div>
-                <div><span>ARCHITECTURE</span><strong>x64</strong></div>
-                <div><span>PACKAGE</span><strong>EXE / 69.7 MB</strong></div>
-                <div><span>CHANNEL</span><strong>Public beta</strong></div>
-              </div>
-              <div class="m-hash"><code id="m-sha256">7DE48689C7923E74BB1C4E2CEC08014DC6D89F4392B1B51E6BC6292A7CF213C7</code><button class="m-copy" type="button" id="m-copy-hash">COPY SHA-256</button></div>
-              <p class="m-warning"><strong>INSTALLER SIGNING</strong><br>The current installer is not Authenticode-signed. Windows SmartScreen may show a warning. Verify the SHA-256 checksum before installing.</p>
+    <section class="section" id="release">
+      <div class="wrap">
+        <div class="release-panel">
+          <div>
+            <p class="section-code">03 / CURRENT RELEASE</p>
+            <h2>MONIX 1.0.0-BETA.2</h2>
+            <p class="release-copy">Public pre-release for Windows x64. Self-contained installer with the application runtime included. Review the release notes and verify the checksum before installation.</p>
+            <div class="release-meta">
+              <div><span>PLATFORM</span><strong>Windows 10 1809+ / 11</strong></div>
+              <div><span>ARCHITECTURE</span><strong>x64</strong></div>
+              <div><span>INSTALLER</span><strong>EXE / 69.7 MB</strong></div>
+              <div><span>CHANNEL</span><strong>PUBLIC BETA</strong></div>
             </div>
-            <div class="m-release-actions" id="download">
-              <a class="m-button" href="https://github.com/belfegor442/Monix-31ago-stable/releases/download/v1.0.0-beta.2/Monix-Setup-1.0.0-beta.2-win-x64.exe">DOWNLOAD FOR WINDOWS <span aria-hidden="true">↗</span></a>
-              <a class="m-button secondary" href="https://github.com/belfegor442/Monix-31ago-stable/releases/tag/v1.0.0-beta.2" target="_blank" rel="noopener noreferrer">RELEASE NOTES <span aria-hidden="true">↗</span></a>
-              <a class="m-button secondary" href="https://github.com/belfegor442/Monix-31ago-stable" target="_blank" rel="noopener noreferrer">SOURCE CODE <span aria-hidden="true">↗</span></a>
-            </div>
+            <div class="hash-row"><code id="sha256">7DE48689C7923E74BB1C4E2CEC08014DC6D89F4392B1B51E6BC6292A7CF213C7</code><button class="copy-button" type="button" id="copy-hash">COPY SHA-256</button></div>
+            <p class="warning"><strong>INSTALLER SIGNING</strong><br>The installer is not Authenticode-signed. Windows SmartScreen may show a warning. Verify the SHA-256 value above before installing.</p>
+          </div>
+          <div class="release-actions" id="download">
+            <a class="button" href="https://github.com/belfegor442/Monix-31ago-stable/releases/download/v1.0.0-beta.2/Monix-Setup-1.0.0-beta.2-win-x64.exe">DOWNLOAD WINDOWS <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://github.com/belfegor442/Monix-31ago-stable/releases/tag/v1.0.0-beta.2" target="_blank" rel="noopener noreferrer">RELEASE NOTES <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://github.com/belfegor442/Monix-31ago-stable" target="_blank" rel="noopener noreferrer">SOURCE REPOSITORY <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="container m-footer">
-    <span class="m-footer-brand">NORTH ASSEMBLY / MONIX</span>
-    <div class="m-footer-links">
-      <a href="https://github.com/belfegor442/Monix-31ago-stable" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
-      <a href="https://discord.gg/wjG8pEdBTG" target="_blank" rel="noopener noreferrer">COMMUNITY ↗</a>
-      <a href="/">NORTH ASSEMBLY ↗</a>
-      <a href="#top">BACK TO TOP ↑</a>
-    </div>
+  <footer class="wrap footer">
+    <span class="footer-brand">NORTH ASSEMBLY / MONIX / 2026</span>
+    <div class="footer-links"><a href="https://github.com/belfegor442/Monix-31ago-stable">GITHUB ↗</a><a href="https://discord.gg/wjG8pEdBTG">COMMUNITY ↗</a><a href="/">NORTH ASSEMBLY ↗</a><a href="#top">BACK TO TOP ↑</a></div>
   </footer>
 
   <script>
     (() => {
-      const menu = document.querySelector(".m-header .menu-button");
-      const nav = document.querySelector(".m-header .nav-links");
+      const menu = document.querySelector(".menu-button");
+      const nav = document.querySelector(".nav-links");
       if (menu && nav) {
         menu.addEventListener("click", () => {
           const open = nav.classList.toggle("is-open");
@@ -178,8 +140,8 @@
           }
         });
       }
-      const copyButton = document.getElementById("m-copy-hash");
-      const hash = document.getElementById("m-sha256");
+      const copyButton = document.getElementById("copy-hash");
+      const hash = document.getElementById("sha256");
       if (copyButton && hash) {
         copyButton.addEventListener("click", async () => {
           try {
